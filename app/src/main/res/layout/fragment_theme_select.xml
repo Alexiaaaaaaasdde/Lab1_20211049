@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="24dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgThemes"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rbCiber" android:text="Ciberseguridad"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/rbRedes" android:text="Redes"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/rbFibra" android:text="Fibra óptica"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnContinue"
+        android:text="Continuar" android:enabled="false"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
